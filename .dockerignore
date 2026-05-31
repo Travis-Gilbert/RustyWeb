@@ -1,0 +1,6 @@
+target/
+data/
+.git/
+.env
+.env.local
+.DS_Store
